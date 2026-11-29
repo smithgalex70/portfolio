@@ -1,7 +1,7 @@
 ---
 layout: project
-title: Analysis of Functions
-description: Class project with Graphs
+title: ENGRD2020 Bridge Design Project
+description: Class project to design a lightweight pedestrian bridge.
 technologies:
   - MATLAB
   - Python
