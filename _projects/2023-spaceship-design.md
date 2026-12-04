@@ -1,19 +1,119 @@
 ---
 layout: project
-title: Spaceship Design
-description: Just a spaceship that I designed
+title: ENGRD2210 Automobile Air-Conditioning System
+description: A project to analyze the different AC design needed when using R-1234yf instead of R-134a.
 technologies:
-  - SolidWorks
-  - Machining
-featured: false   # change to true to always show this project on your home page
+  - 
+  - 
+featured: true   # change to true to always show this project on your home page
 image: /assets/images/spaceship-design.jpg
 imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
 
-In 2021, NASA asked me to design a spaceship...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+As a final portfolio project for ENGRD2210, we were tasked with analyzing the effects on an automobile air-conditioning system when you change R-134a to R-1234yf. The redesigned system was also required to provide the same evaporator cooling capacity when operating at
+the same evaporator temperature. 
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+The AC system can be modelled as shown below:
 
+<img src="/portfolio/assets/images/ac_model.png" alt="Model of the air-conditioning system">
+
+As each process occurs, the i
+
+<table>
+  <thead>
+    <tr>
+      <th style="white-space: nowrap;">State</th>
+      <th style="white-space: nowrap;">Description</th>
+      <th style="white-space: nowrap;">Pressure (units)</th>
+      <th style="white-space: nowrap;">Temperature (℃)</th>
+      <th style="white-space: nowrap;">Enthalpy (kJ/kG)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Saturated vapor, compressor inlet </td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2s</td>
+      <td>Isentropic compressor outlet</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Actual compressor outlet</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Saturated liquid, condenser outlet </td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Expansion-valve outlet</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th style="white-space: nowrap;">Gas</th>
+      <th style="white-space: nowrap;"></th>
+      <th style="white-space: nowrap;">Pressure (units)</th>
+      <th style="white-space: nowrap;">Temperature (℃)</th>
+      <th style="white-space: nowrap;">Enthalpy (kJ/kG)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Saturated vapor, compressor inlet </td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2s</td>
+      <td>Isentropic compressor outlet</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Actual compressor outlet</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Saturated liquid, condenser outlet </td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Expansion-valve outlet</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
