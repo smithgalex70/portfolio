@@ -13,9 +13,7 @@ imagealt: Model of the air-conditioning system
 
 As a final portfolio project for ENGRD2210, we were tasked with analyzing the effects on an automobile air-conditioning system when you change R-134a to R-1234yf. The redesigned system was also required to provide the same evaporator cooling capacity when operating at the same evaporator temperature. 
 
-The AC system can be modelled as shown below:
 
-Each process causes a change in the 
 
 <table>
   <thead>
@@ -24,9 +22,9 @@ Each process causes a change in the
       <th style="white-space: nowrap;">Description</th>
       <th style="white-space: nowrap;">Pressure (bar)</th>
       <th style="white-space: nowrap;">Temperature (℃)</th>
-      <th style="white-space: nowrap;">Enthalpy (kJ/kG)</th>
-      <th style="white-space: nowrap;">Entropy (kJ/kG*K)</th>
-      <th style="white-space: nowrap;">Specific Volume (m^3/kg)</th>
+      <th style="white-space: nowrap;">Enthalpy (kJ/kg)</th>
+      <th style="white-space: nowrap;">Entropy (kJ/kg*K)</th>
+      <th style="white-space: nowrap;">Specific Volume (m³/kg)</th>
     </tr>
   </thead>
   <tbody>
@@ -78,9 +76,6 @@ Each process causes a change in the
   </tbody>
 </table>
 
-These values were calculated here. 
-
-
 
 <table>
   <thead>
@@ -123,10 +118,24 @@ These values were calculated here.
       <td>2.29%</td>
     </tr>
     <tr>
-      <th style="white-space: nowrap;">Volumetric Flow Rate (m^3/hr)</th>
+      <th style="white-space: nowrap;">Volumetric Flow Rate (m³/hr)</th>
       <td>10.19</td>
       <td>11.7</td>
       <td>14.8%</td>
     </tr>
   </tbody>
 </table>
+
+All of the calculations are shown below: 
+
+![Part A and B1 Calculations](/assets/images/A_B1_calcs.jpeg)
+![Part B questions 2, 3](/assets/images/B23_calcs.jpeg)
+![Part B questions 4,5](/assets/images/B45_calcs.jpeg)
+![Part C Calculations](/assets/images/C_calcs.jpeg)
+![Part D questions 1, 2](/assets/images/D12_calcs.jpeg)
+![Part D question 4](/assets/images/D4_calcs.jpeg)
+![Part D questions 5, 6, 7](/assets/images/D567_calcs.jpeg)
+
+In order to convert the gas utilized from R-134a to R-1234yf, several changes would need to be made. First, the compressor would need to be able to handle a 33.6% greater mass flow rate. The expansion valve would also need to handle the increase. It would also need to support a 14.8% increase in volumetric flow rate. Assuming the compressor speed and volumetric efficiency remain unchanged (D3), the compressor displacement must also increase by 14.8%. This is because the percentage increase in volumetric flow rate would be equivalent to the percentage increase in displacement. Lastly, the compressor would require a power increase of 10.6%.
+
+While the gas could be theoretically changed from R-134a to R-1234yf, but it would be much less efficient with a 9.37% decrease in COP. It would also require greater power and a much larger compressor in order to handle the increased mass and volumetric flow rate.
