@@ -128,13 +128,13 @@ As a final portfolio project for ENGRD2210, we were tasked with analyzing the ef
 
 All of the calculations are shown below: 
 
-![Part A and B1 Calculations](/assets/images/A_B1_calcs.jpeg)
-![Part B questions 2, 3](/assets/images/B23_calcs.jpeg)
-![Part B questions 4,5](/assets/images/B45_calcs.jpeg)
-![Part C Calculations](/assets/images/C_calcs.jpeg)
-![Part D questions 1, 2](/assets/images/D12_calcs.jpeg)
-![Part D question 4](/assets/images/D4_calcs.jpeg)
-![Part D questions 5, 6, 7](/assets/images/D567_calcs.jpeg)
+![Part A and B1 Calculations]({{ '/assets/images/A_B1_calcs.jpeg' | relative_url }})
+![Part B questions 2, 3]({{ '/assets/images/B23_calcs.jpeg' | relative_url }})
+![Part B questions 4, 5]({{ '/assets/images/B45_calcs.jpeg' | relative_url }})
+![Part C Calculations]({{ '/assets/images/C_calcs.jpeg' | relative_url }})
+![Part D questions 1, 2]({{ '/assets/images/D12_calcs.jpeg' | relative_url }})
+![Part D question 4]({{ '/assets/images/D4_calcs.jpeg' | relative_url }})
+![Part D questions 5, 6, 7]({{ '/assets/images/D567_calcs.jpeg' | relative_url }})
 
 In order to convert the gas utilized from R-134a to R-1234yf, several changes would need to be made. First, the compressor would need to be able to handle a 33.6% greater mass flow rate. The expansion valve would also need to handle the increase. It would also need to support a 14.8% increase in volumetric flow rate. Assuming the compressor speed and volumetric efficiency remain unchanged (D3), the compressor displacement must also increase by 14.8%. This is because the percentage increase in volumetric flow rate would be equivalent to the percentage increase in displacement. Lastly, the compressor would require a power increase of 10.6%.
 
