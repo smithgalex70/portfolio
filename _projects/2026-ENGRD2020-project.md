@@ -88,7 +88,7 @@ Before I started looking at materials, I looked at what pedestrian bridges are u
 
 Steel is better for longer spanning bridges, heavier loads and cheaper upfront costs. However, aluminum is much more lightweight and has better corrosion resistance (which is good for Ithaca, a snowy environment).
 
-All of this information is from a short Google search, and must be verified. From my time on CUAir, I have been able to work with aluminum a decent bit. I most commonly used 5052-H32 aluminum, however I recently have begun looking into 6061 aluminum because it is stronger, despite being less bendable. I do not know much about structural steel, so I will use the baseline data from our formula sheet. If steel turns out to be a more efficient design choice, I will look into different type.
+All of this information is from a short Google search, and must be verified. From my time on CUAir, I have been able to work with aluminum a decent bit. I most commonly used 5052-H32 aluminum, however I recently have begun looking into 6061 aluminum because it is stronger, despite being less bendable. I do not know much about structural steel, so I will use the baseline data from our formula sheet.
 
 The material properties for the 6061 aluminum and structural steel, respectively, are below:
 
@@ -96,12 +96,41 @@ The material properties for the 6061 aluminum and structural steel, respectively
 
 ![6061 Material Properties (source: Prelim 2 Formula Sheet)]({{ '/assets/images/steel_material_properties.png' | relative_url }})
 
+## Minimum Cross-Section and I calculation
+
+![Minimum Cross-Section]({{ '/assets/images/yield_calc_1.png' | relative_url }})
+
+![Minimum I Value]({{ '/assets/images/buckling_calc_1.png' | relative_url }})
+
+After conducting the buckling calculation, I realized the Warren truss was out of the picture. It had a greater max compressive force and length, mean it required a greater I value. Given it already required more material, it would only be cost-effective if the cross-area was more efficient. However, since the cross-section would not be, I stopped analyzing the Warren truss at this point.
+
+When designing the cross-section, I decided to look at a hollow tube. This would maximize the moment I while minimizing the cross-sectional area. Because the required area was so much less than the required I value, this made sense. I also only analyzed a square tube, to make the equation simplify from bh^3/12 to b^4/12
+
+![Cross-section Drawing]({{ '/assets/images/cross-section_drawing.jpeg' | relative_url }})
+
+I then calculated possible dimensions for the aluminum and steel tube, before finding their buckling and yield FOS.
+
+![Possible Aluminum Dimensions]({{ '/assets/images/aluminum_dimensions.jpeg' | relative_url }})
+
+![Possible Steel Dimensions, Yield FOS]({{ '/assets/images/steel_dimensions_yield_fos.jpeg' | relative_url }})
+
+![Buckling FOS]({{ '/assets/images/buckling_fos.jpeg' | relative_url }})
+
+At this point I stopped pursuing the Howe design. Because Pratt has diagonal beams in tension that resist buckling, and the buckling FOS was relatively low, I wanted to pursue something that would be more safe. 
+
+<br>
+
+# Vertical deflection calculation
+
+
 
 **Dimensioned engineering drawing**
-**Material and cross-section selection justification with stress analysis**
-**Vertical deflection calculation**
 **Total structural mass calculation**
 **Comparison of design iterations**
-**Final design drawing and engineering recommendations**
+
+
+# Final design drawing and engineering recommendations
+
+I would recommend building two Pratt truss designs with a hollow square cross-section of outer-diameter 72mm and inner diameter 68.5mm. The total mass would be 51kg per truss, or 102kg total. At a cost of roughly $10/kg (via Google), the total price would be $510. The yield factor of safety would be 12.06 and the buckling factor of safety would be 2.09. Additionally, the deflection would be only 7.84mm compared to the required 15mm. Even though the steel deflects slightly less (3.45mm), it is much heavier at 116kg/truss. Since the question asks to optimize for weight, I decided to use a pratt truss as it was signifcantly lighter.
 
 
